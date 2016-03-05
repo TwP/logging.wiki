@@ -1,1 +1,1 @@
-Welcome to the logging wiki!
+* [3rd Party Extensions](https://github.com/TwP/logging/wiki/3rd-Party-Extensions)
