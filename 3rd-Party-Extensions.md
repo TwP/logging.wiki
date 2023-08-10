@@ -5,6 +5,7 @@
 * [Bugsnag](https://github.com/koshigoe/logging-bugsnag)
 * [Email](https://github.com/TwP/logging-email)
 * [Google Cloud](https://github.com/tobiasstrebitzer/logging-google-cloud)
+* [Honeybadger](https://github.com/sshaw/logging-honeybadger)
 * [Logentries](https://github.com/gametimesf/logentries-logging)
 * [Logstash](https://github.com/preisanalytics/logging-logstash)
 * [Lumberjack](https://rubygems.org/gems/logging-lumberjack)
